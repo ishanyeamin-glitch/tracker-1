@@ -1,0 +1,136 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Color Palette from Stitch Design */
+  --color-tertiary-fixed-dim: #c7c5ce;
+  --color-tertiary-container: #e3e1ea;
+  --color-inverse-on-surface: #313032;
+  --color-error-container: #93000a;
+  --color-on-tertiary-fixed: #1b1b21;
+  --color-on-surface: #e5e1e4;
+  --color-inverse-primary: #506600;
+  --color-surface-tint: #abd600;
+  --color-on-background: #e5e1e4;
+  --color-on-tertiary-container: #64646b;
+  --color-on-primary-fixed: #161e00;
+  --color-on-tertiary-fixed-variant: #46464d;
+  --color-secondary-fixed: #e4e1e5;
+  --color-surface-container-high: #2a2a2c;
+  --color-outline-variant: #444933;
+  --color-error: #ffb4ab;
+  --color-surface-container: #201f22;
+  --color-on-tertiary: #303037;
+  --color-surface-container-lowest: #0e0e10;
+  --color-tertiary: #ffffff;
+  --color-secondary: #c8c6c9;
+  --color-on-error-container: #ffdad6;
+  --color-on-secondary-container: #b6b4b8;
+  --color-surface-variant: #353437;
+  --color-secondary-container: #47464a;
+  --color-tertiary-fixed: #e3e1ea;
+  --color-on-secondary: #303033;
+  --color-background: #131315;
+  --color-on-primary-container: #556d00;
+  --color-on-primary-fixed-variant: #3c4d00;
+  --color-on-error: #690005;
+  --color-on-surface-variant: #c4c9ac;
+  --color-surface-container-low: #1c1b1d;
+  --color-on-primary: #283500;
+  --color-outline: #8e9379;
+  --color-surface-bright: #39393b;
+  --color-primary-fixed-dim: #abd600;
+  --color-primary-fixed: #c3f400;
+  --color-on-secondary-fixed-variant: #47464a;
+  --color-primary: #ffffff;
+  --color-surface: #131315;
+  --color-surface-dim: #131315;
+  --color-secondary-fixed-dim: #c8c6c9;
+  --color-primary-container: #c3f400;
+  --color-inverse-surface: #e5e1e4;
+  --color-surface-container-highest: #353437;
+  --color-on-secondary-fixed: #1b1b1e;
+
+  /* Typography */
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "Geist", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Font Sizes */
+  --text-headline-xl: 32px;
+  --text-headline-xl--line-height: 38px;
+  --text-headline-xl--letter-spacing: -0.02em;
+
+  --text-headline-xl-mobile: 26px;
+  --text-headline-xl-mobile--line-height: 32px;
+  --text-headline-xl-mobile--letter-spacing: -0.02em;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 26px;
+  --text-headline-md--letter-spacing: -0.01em;
+
+  --text-label-mono-sm: 11px;
+  --text-label-mono-sm--line-height: 14px;
+  --text-label-mono-sm--letter-spacing: 0.04em;
+
+  --text-label-mono-lg: 14px;
+  --text-label-mono-lg--line-height: 18px;
+  --text-label-mono-lg--letter-spacing: -0.01em;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: -0.01em;
+}
+
+@layer base {
+  html,
+  body {
+    width: 100%;
+    min-height: 100dvh;
+    margin: 0;
+    padding: 0;
+    background-color: #131315;
+    color: #e5e1e4;
+    font-family: var(--font-sans);
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

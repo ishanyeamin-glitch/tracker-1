@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "tertiary-fixed-dim": "#c7c5ce", "tertiary-container": "#e3e1ea", "inverse-on-surface": "#313032", "error-container": "#93000a", "on-tertiary-fixed": "#1b1b21", "on-surface": "#e5e1e4", "inverse-primary": "#506600", "surface-tint": "#abd600", "on-background": "#e5e1e4", "on-tertiary-container": "#64646b", "on-primary-fixed": "#161e00", "on-tertiary-fixed-variant": "#46464d", "secondary-fixed": "#e4e1e5", "surface-container-high": "#2a2a2c", "outline-variant": "#444933", "error": "#ffb4ab", "surface-container": "#201f22", "on-tertiary": "#303037", "surface-container-lowest": "#0e0e10", "tertiary": "#ffffff", "secondary": "#c8c6c9", "on-error-container": "#ffdad6", "on-secondary-container": "#b6b4b8", "surface-variant": "#353437", "secondary-container": "#47464a", "tertiary-fixed": "#e3e1ea", "on-secondary": "#303033", "background": "#131315", "on-primary-container": "#556d00", "on-primary-fixed-variant": "#3c4d00", "on-error": "#690005", "on-surface-variant": "#c4c9ac", "surface-container-low": "#1c1b1d", "on-primary": "#283500", "outline": "#8e9379", "surface-bright": "#39393b", "primary-fixed-dim": "#abd600", "primary-fixed": "#c3f400", "on-secondary-fixed-variant": "#47464a", "primary": "#ffffff", "surface": "#131315", "surface-dim": "#131315", "secondary-fixed-dim": "#c8c6c9", "primary-container": "#c3f400", "inverse-surface": "#e5e1e4", "surface-container-highest": "#353437", "on-secondary-fixed": "#1b1b1e" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-sm": "0.5rem", "space-md": "1rem", "gutter": "1rem", "margin": "1.25rem", "space-lg": "1.5rem", "space-xl": "2.5rem", "space-xs": "0.25rem" }, fontFamily: { "headline-xl": ["Space Grotesk"], "headline-xl-mobile": ["Space Grotesk"], "body-md": ["Geist"], "display-hero-mobile": ["Space Grotesk"], "label-mono-sm": ["JetBrains Mono"], "body-lg": ["Geist"], "label-mono-lg": ["JetBrains Mono"], "display-hero": ["Space Grotesk"], "headline-md": ["Space Grotesk"] }, fontSize: { "headline-xl": ["32px", { lineHeight: "38px", letterSpacing: "-0.02em", fontWeight: "600" }], "headline-xl-mobile": ["26px", { lineHeight: "32px", letterSpacing: "-0.02em", fontWeight: "600" }], "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "400" }], "display-hero-mobile": ["40px", { lineHeight: "44px", letterSpacing: "-0.03em", fontWeight: "700" }], "label-mono-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "500" }], "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "-0.01em", fontWeight: "400" }], "label-mono-lg": ["14px", { lineHeight: "18px", letterSpacing: "-0.01em", fontWeight: "500" }], "display-hero": ["56px", { lineHeight: "60px", letterSpacing: "-0.04em", fontWeight: "700" }], "headline-md": ["20px", { lineHeight: "26px", letterSpacing: "-0.01em", fontWeight: "600" }] } } } }</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#131315;color:#e5e1e4;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_12px_rgba(0,0,0,0.5)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="LockedIn Brand Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXBPgx_RzKHr24pQvCaLg9fXsAa076XvtVvWSefoKrqNqcZBjntl-XDKUyoKCya-GNSoHNnQB51h5pRS57SOzLNIQAaFXEsRC-pqWFmzRluXgscEdty3lPKv_HPMKBKMZaunwAMBGkqBaR7fByO5FaxF-mRVLnG1OTmkJAN7MFikHLhgeLiv_hc2SwdjlogAFDUIswcuuty-yWyoy_cp7kvp3Hy6vOksqtoUKCyBu4Qia4q4JcNHlpaQ"/><div class="flex flex-col min-w-0"><span class="font-headline-md text-headline-md tracking-tight text-primary leading-none uppercase truncate">LockedIn</span><span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant truncate">Recovery</span></div></div><div class="flex items-center gap-space-sm flex-shrink-0"><div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high"><span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span><span class="font-label-mono-sm text-label-mono-sm text-primary-container font-medium tracking-wide">Day 14 of 30</span></div><button aria-label="User profile" class="w-11 h-11 flex items-center justify-center rounded-full p-0.5 focus:outline-none" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaxb3yN7zG3zfIEpQUNVfJ7bS2h8gXuzccMe0IvDidiwqRVo7XZq_KrRwWXAZ0IhFufD8potOHNUySIJKyJbsi18QPj7C7Ux1uLZCQgIQmEJUEndxt2qdwSGKXQyww2BQHDOWJdX3QDf8FXWRaP8Y8fH0-Gz2ryQJ78MUzsaDt0RFZuQDJavWFfuZzMuMPiVgPLvvW-Iu4dL4RtAznWLSGHS4PGwzLOTb3GXqjGucoGB9uYZ2qReGCeQ"/></button></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface flex-1"><div class="flex flex-col w-full px-margin pb-space-xl space-y-space-lg">
+<!-- Header Sub-banner -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span>
+</span>
+<span class="font-label-mono-sm text-label-mono-sm uppercase text-on-surface tracking-wider">Sunday Recovery Vault</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-primary-container">
+<span class="material-symbols-outlined text-sm leading-none" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="font-label-mono-sm text-label-mono-sm font-semibold tracking-tight">Rebalanced • 5.0h Queued</span>
+</div>
+</div>
+<!-- Primary Hero Card: Total Outstanding Liability -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low p-5 space-y-space-md shadow-xl">
+<div class="absolute -top-16 -right-16 w-36 h-36 rounded-full bg-primary-container/10 blur-2xl pointer-events-none"></div>
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<div class="flex items-center gap-1.5">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant uppercase tracking-widest">Total Outstanding Liability</span>
+<span class="px-1.5 py-0.5 rounded text-[10px] font-mono font-bold bg-error-container text-on-error-container tracking-wider">DEFICIT</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl-mobile text-headline-xl-mobile text-primary tracking-tight">5.0h</span>
+<span class="font-label-mono-lg text-label-mono-lg text-primary-fixed-dim">Discipline Debt</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant block">Clearance Deadline</span>
+<span class="font-label-mono-sm text-label-mono-sm text-error font-semibold flex items-center justify-end gap-1 mt-0.5">
+<span class="material-symbols-outlined text-xs">schedule</span>
+          Sun 23:59
+        </span>
+</div>
+</div>
+<!-- Breakdown Ledger Sub-bar -->
+<div class="p-3 rounded-lg bg-surface-container space-y-2">
+<div class="flex items-center justify-between text-xs font-mono">
+<span class="text-on-surface flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+          Study: <span class="text-primary font-bold">4.0h</span>
+<span class="text-[10px] text-on-surface-variant">(2.5h backlog + 1.5h offload)</span>
+</span>
+<span class="text-on-surface flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+          Hypertrophy: <span class="text-primary font-bold">1.0h</span>
+</span>
+</div>
+<!-- Capacity Gauge -->
+<div class="space-y-1">
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden flex">
+<div class="h-full bg-primary-container" style="width: 66.6%;"></div>
+<div class="h-full bg-secondary-fixed-dim" style="width: 16.7%;"></div>
+<div class="h-full bg-surface-variant" style="width: 16.7%;"></div>
+</div>
+<div class="flex justify-between items-center text-[10px] font-mono text-on-surface-variant pt-0.5">
+<span>5.0h Active Allocation</span>
+<span>Buffer Remaining: 1.0h (Max 6.0h)</span>
+</div>
+</div>
+</div>
+<!-- Shield Protection Banner -->
+<div class="flex items-center gap-3 p-3 rounded-lg bg-surface-container-highest/60 text-on-surface">
+<div class="w-8 h-8 rounded-full bg-primary-container/15 flex items-center justify-center flex-shrink-0 text-primary-container">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">shield</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-snug">
+<strong class="text-on-surface font-medium">Sunday auto-absorption preserves your 14-Day Streak.</strong> Failure drops streak balance directly to Day 0.
+      </p>
+</div>
+</div>
+<!-- Delinquency Audit Section -->
+<div class="space-y-space-sm">
+<div class="flex items-center justify-between px-1">
+<h2 class="font-headline-md text-headline-md text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-base">receipt_long</span>
+        Logged Delinquencies
+      </h2>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">3 Audited Events</span>
+</div>
+<div class="space-y-2.5">
+<!-- Item 1: Offloaded Today (Highlighted) -->
+<div class="relative rounded-lg bg-surface-container p-3.5 space-y-2 transition-all shadow-[0_0_16px_-4px_rgba(195,244,0,0.2)]">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-primary-container text-on-primary-container uppercase tracking-wide">
+              Just Added • Day 14
+            </span>
+<span class="font-headline-md text-headline-md text-primary tracking-tight text-sm">Friday Deficit Offload</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm font-semibold text-error">+1.5h Debt</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1 font-mono">
+<span class="material-symbols-outlined text-xs text-on-surface-variant">timer_off</span>
+            1.5h Deep Work Skipped
+          </span>
+<span class="font-mono text-primary-fixed-dim flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">redo</span>
+            Shifted 16:30 PM Sun
+          </span>
+</div>
+<div class="text-[11px] font-mono px-2 py-1 rounded bg-surface-container-high text-on-surface flex items-center justify-between">
+<span class="text-on-surface-variant truncate">Reason: Exam Crunch Exhaustion</span>
+<span class="text-primary-container font-medium flex items-center gap-0.5 flex-shrink-0">
+<span class="material-symbols-outlined text-xs">verified</span> Rebalanced
+          </span>
+</div>
+</div>
+<!-- Item 2: Thursday Skip -->
+<div class="rounded-lg bg-surface-container-low p-3.5 space-y-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded text-[10px] font-mono bg-surface-container-high text-on-surface-variant uppercase">
+              Day 11
+            </span>
+<span class="font-headline-md text-headline-md text-on-surface text-sm">Thursday Skip</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm font-semibold text-error">+1.5h Debt</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1 font-mono">
+<span class="material-symbols-outlined text-xs text-on-surface-variant">timer_off</span>
+            1.5h Deep Work Skipped
+          </span>
+<span class="font-mono text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-on-surface-variant">redo</span>
+            Shifted 09:00 AM Sun
+          </span>
+</div>
+<div class="text-[11px] font-mono px-2 py-1 rounded bg-surface-container text-on-surface-variant flex items-center justify-between">
+<span class="truncate">Reason: Exam exhaustion</span>
+<span class="text-on-surface-variant flex items-center gap-0.5">Queued</span>
+</div>
+</div>
+<!-- Item 3: Friday Double Skip -->
+<div class="rounded-lg bg-surface-container-low p-3.5 space-y-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded text-[10px] font-mono bg-surface-container-high text-on-surface-variant uppercase">
+              Day 12
+            </span>
+<span class="font-headline-md text-headline-md text-on-surface text-sm">Friday Double Skip</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm font-semibold text-error">+2.0h Debt</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1 font-mono">
+<span class="material-symbols-outlined text-xs text-on-surface-variant">timer_off</span>
+            1.0h Study + 1.0h Gym
+          </span>
+<span class="font-mono text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-on-surface-variant">redo</span>
+            Split: 10:00 &amp; 14:00 Sun
+          </span>
+</div>
+<div class="text-[11px] font-mono px-2 py-1 rounded bg-surface-container text-on-surface-variant flex items-center justify-between">
+<span class="truncate">Reason: Travel emergency</span>
+<span class="text-on-surface-variant flex items-center gap-0.5">Queued</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Dynamic Sunday Blueprint Timeline -->
+<div class="space-y-space-sm pt-space-xs">
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-base">alt_route</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Dynamic Sunday Blueprint</h2>
+</div>
+<span class="px-2 py-0.5 rounded-full font-label-mono-sm text-[10px] bg-primary-container/20 text-primary-container font-semibold uppercase tracking-tight">
+        4 Blocks (5.0h)
+      </span>
+</div>
+<!-- Connected Timeline List -->
+<div class="relative pl-6 space-y-4">
+<!-- Vertical Connecting Line -->
+<div class="absolute left-2.5 top-3 bottom-5 w-0.5 bg-surface-container-highest"></div>
+<!-- Node 1: Block 1 -->
+<div class="relative group">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-primary-container ring-4 ring-surface"></div>
+<div class="rounded-lg bg-surface-container p-3 space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-primary-container font-semibold">09:00 - 11:30</span>
+<span class="font-label-mono-sm text-[10px] px-1.5 py-0.5 rounded bg-surface-container-high text-primary">+2.5h Recovery</span>
+</div>
+<div class="font-headline-md text-sm text-on-surface">Catch-up Deep Work</div>
+<p class="font-body-md text-xs text-on-surface-variant">
+            Compounding microeconomics sprint + structural code audit.
+          </p>
+</div>
+</div>
+<!-- Node 2: Buffer Block -->
+<div class="relative group">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-surface-variant ring-4 ring-surface"></div>
+<div class="rounded-lg bg-surface-container-low p-2.5 flex items-center justify-between opacity-80">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">local_cafe</span>
+<div class="truncate">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant font-medium block">11:30 - 14:00 (Buffering)</span>
+<span class="text-xs text-on-surface truncate">Refuel &amp; System Cooldown</span>
+</div>
+</div>
+<span class="font-label-mono-sm text-[10px] text-on-surface-variant font-mono">Rest Interval</span>
+</div>
+</div>
+<!-- Node 3: Hypertrophy Block -->
+<div class="relative group">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-secondary-fixed ring-4 ring-surface"></div>
+<div class="rounded-lg bg-surface-container p-3 space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-secondary-fixed font-semibold">14:00 - 15:00</span>
+<span class="font-label-mono-sm text-[10px] px-1.5 py-0.5 rounded bg-surface-container-high text-primary">+1.0h Recovery</span>
+</div>
+<div class="font-headline-md text-sm text-on-surface">Make-up Hypertrophy Session</div>
+<p class="font-body-md text-xs text-on-surface-variant">
+            Posterior chain deficit liquidation. High volume barbell &amp; accessories.
+          </p>
+</div>
+</div>
+<!-- Node 4: Offloaded Today Block (NEW) -->
+<div class="relative group">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-primary-container ring-4 ring-surface shadow-[0_0_8px_rgba(195,244,0,0.8)]"></div>
+<div class="rounded-lg bg-surface-container-high p-3 space-y-1.5 shadow-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="font-label-mono-sm text-label-mono-sm text-primary-container font-bold">16:30 - 18:00</span>
+<span class="px-1.5 py-0.2 rounded text-[9px] font-mono bg-primary-container text-on-primary-container font-extrabold">NEW QUEUE</span>
+</div>
+<span class="font-label-mono-sm text-[10px] px-1.5 py-0.5 rounded bg-surface-container text-primary-container font-semibold">+1.5h Recovery</span>
+</div>
+<div class="font-headline-md text-sm text-primary">Offloaded Deep Work Block</div>
+<p class="font-body-md text-xs text-on-surface-variant">
+            Algorithmic Systems Catch-up queued from Friday daily audit.
+          </p>
+</div>
+</div>
+<!-- Final Completion Milestone -->
+<div class="relative group">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-surface-tint ring-4 ring-surface"></div>
+<div class="rounded-lg bg-surface-container-lowest p-3 space-y-1">
+<div class="flex items-center gap-1.5 text-primary-container font-label-mono-sm text-label-mono-sm font-semibold">
+<span class="material-symbols-outlined text-sm">verified</span>
+            18:00 • Target Met &amp; Ledger Rezeroed
+          </div>
+<p class="font-body-md text-xs text-on-surface-variant">
+            All 5.0h Debt Cleared. 30-Day streak baseline reinstated and protected through next cycle.
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Footer CTA -->
+<div class="pt-space-sm space-y-2.5">
+<button class="w-full h-12 rounded-lg bg-primary-container text-on-primary-container font-headline-md text-sm font-bold flex items-center justify-center gap-2 tracking-tight transition-transform active:scale-[0.98] shadow-[0_0_20px_rgba(195,244,0,0.25)]" id="lockScheduleBtn" type="button">
+<span class="material-symbols-outlined text-lg leading-none" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span>Lock Rebalanced Sunday Schedule (5.0h Total)</span>
+</button>
+<button class="w-full h-11 rounded-lg bg-surface-container-high text-on-surface font-headline-md text-xs font-semibold flex items-center justify-center gap-1.5 tracking-tight hover:bg-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-base leading-none">tune</span>
+<span>Adjust Blocks Manually</span>
+</button>
+</div>
+<script>
+    (function() {
+      const lockBtn = document.getElementById('lockScheduleBtn');
+      if (lockBtn) {
+        lockBtn.addEventListener('click', function() {
+          const originalHTML = this.innerHTML;
+          this.innerHTML = '<span class="material-symbols-outlined text-lg animate-spin">sync</span><span>Enforcing Protocol...</span>';
+          this.disabled = true;
+          setTimeout(() => {
+            this.innerHTML = '<span class="material-symbols-outlined text-lg" style="font-variation-settings: \'FILL\' 1;">check_circle</span><span>5.0h Protocol Locked</span>';
+            this.classList.remove('bg-primary-container', 'text-on-primary-container');
+            this.classList.add('bg-surface-container-high', 'text-primary-container');
+          }, 800);
+        });
+      }
+    })();
+  </script>
+</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_16px_rgba(0,0,0,0.6)]" data-active-classes="text-primary-container font-semibold"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors focus:outline-none" data-path="daily" href="#"><span class="material-symbols-outlined text-xl leading-none mb-1">check_box</span><span class="font-label-mono-sm text-label-mono-sm tracking-tight">Daily</span></a><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors focus:outline-none" data-path="lockdown" href="#"><span class="material-symbols-outlined text-xl leading-none mb-1">lock</span><span class="font-label-mono-sm text-label-mono-sm tracking-tight">Lockdown</span></a><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors focus:outline-none" data-path="recovery" href="#"><span class="material-symbols-outlined text-xl leading-none mb-1">published_with_changes</span><span class="font-label-mono-sm text-label-mono-sm tracking-tight">Recovery</span></a><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors focus:outline-none" data-path="monthly" href="#"><span class="material-symbols-outlined text-xl leading-none mb-1">insights</span><span class="font-label-mono-sm text-label-mono-sm tracking-tight">Monthly</span></a></div></nav></body></html>

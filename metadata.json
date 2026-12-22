@@ -1,0 +1,6 @@
+{
+  "name": "LockedIn",
+  "description": "Weekend Recovery Vault, focus lockdown, and 30-day discipline debt tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
